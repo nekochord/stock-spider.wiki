@@ -4,5 +4,9 @@
 
 | Column | Type | 說明 |
 | ------ | ------ | ------|
-| Header      | Title       |
-| Paragraph   | Text        |
+| code | varchar ||
+| name | varchar ||
+| market_type | varchar ||
+| stock_type | varchar ||
+| industry_type | varchar ||
+| issuance_date | date ||
